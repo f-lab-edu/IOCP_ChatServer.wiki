@@ -6,3 +6,8 @@
 1. Send가 실행 중일 땐 Queue에 Packet을 적재한다.
 2. Send가 실행하고 있지 않으면 Queue에 있는 Packet을 모두 모아 보낸다.
 
+
+### Queue 임계영역 문제
+- 패킷을 모아 보낼 때, Queue가 공유자원이 되어 임계영역 문제가 발생한다.
+  => push, pop (동시 실행 가능성 O)
+- concurrentQueue를 사용함.
