@@ -1,0 +1,8 @@
+![제목 없는 다이어그램 drawio](https://github.com/f-lab-edu/IOCP_ChatServer/assets/82389915/95247d2b-58cb-4801-accd-3a56694273a1)
+
+- WSASend는 동시에 실행되선 안된다.
+
+### 패킷 모아 보내기
+1. Send가 실행 중일 땐 Queue에 Packet을 적재한다.
+2. Send가 실행하고 있지 않으면 Queue에 있는 Packet을 모두 모아 보낸다.
+
