@@ -20,3 +20,8 @@ ex) push(id); push(chat);
   -> buffer를 세팅하고 pop함수만 사용할 수 있다.
 - WRITE_TYPE 
   -> buffer를 채워나가고 push함수만 사용할 수 있다.
+
+
+### 패킷 Boradcast
+- 패킷을 Send하면 buffer의 readPos가 움직여 여럿에게 버퍼가 같은 패킷을 보낼 수 없다.
+- BoradCast 시 각자의 Session의 Buffer에 데이터를 복사해 보낸다.
